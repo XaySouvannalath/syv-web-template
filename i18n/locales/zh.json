@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "home": "首页",
+    "about": "关于",
+    "theme": "主题"
+  },
+  "home": {
+    "title": "欢迎使用 Nuxt 4!",
+    "subtitle": "这是您的首页。开始构建令人惊叹的东西吧！",
+    "features": {
+      "title": "特性",
+      "nuxt4": "Nuxt 4.0 拥有最新改进",
+      "typescript": "TypeScript 支持",
+      "autoimports": "自动导入",
+      "routing": "基于文件的路由",
+      "pinia": "Pinia 状态管理",
+      "eslint": "ESLint 代码质量",
+      "environment": "环境配置 (DEV/UAT/PROD)",
+      "theme": "明亮/暗黑主题支持",
+      "elementplus": "Element Plus UI 框架",
+      "i18n": "国际化支持",
+      "axios": "Axios HTTP 客户端"
+    },
+    "environment": {
+      "title": "⚙️ 环境配置",
+      "environment": "环境：",
+      "apiBase": "API 基础：",
+      "appName": "应用名称：",
+      "logoUrl": "Logo URL："
+    },
+    "commands": {
+      "title": "🚀 环境命令",
+      "development": "开发",
+      "uat": "UAT",
+      "production": "生产",
+      "devDescription": "使用 .env.dev 配置",
+      "uatDescription": "使用 .env.uat 配置",
+      "prodDescription": "使用 .env.prod 配置"
+    },
+    "links": {
+      "title": "快速链接",
+      "aboutTitle": "关于页面",
+      "aboutDescription": "了解更多关于这个项目",
+      "docsTitle": "文档",
+      "docsDescription": "查找关于 Nuxt 功能的深入信息",
+      "githubTitle": "GitHub",
+      "githubDescription": "查看 Nuxt 源代码并贡献"
+    }
+  },
+  "about": {
+    "title": "关于这个项目",
+    "subtitle": "这是一个具有现代开发功能的 Nuxt 4 应用程序模板。",
+    "techStack": {
+      "title": "技术栈",
+      "nuxt": {
+        "title": "Nuxt 4",
+        "description": "Nuxt 框架的最新版本，具有改进的性能和开发者体验。"
+      },
+      "typescript": {
+        "title": "TypeScript",
+        "description": "类型安全的开发，完全支持 TypeScript。"
+      },
+      "pinia": {
+        "title": "Pinia",
+        "description": "现代状态管理，直观且类型安全。"
+      },
+      "eslint": {
+        "title": "ESLint",
+        "description": "代码质量工具，保持一致和清洁的代码。"
+      },
+      "elementplus": {
+        "title": "Element Plus",
+        "description": "Vue 3 的综合 UI 框架，具有可定制主题。"
+      },
+      "i18n": {
+        "title": "国际化",
+        "description": "多语言支持，自动语言环境检测。"
+      },
+      "axios": {
+        "title": "Axios",
+        "description": "基于 Promise 的 HTTP 客户端，用于 API 通信。"
+      }
+    },
+    "backToHome": "← 返回首页"
+  },
+  "theme": {
+    "light": "明亮",
+    "dark": "暗黑",
+    "switchTo": "切换到{mode}模式"
+  },
+  "language": {
+    "current": "语言",
+    "switch": "切换语言"
+  },
+  "footer": {
+    "copyright": "© 2025 Nuxt 4 App. 用 ❤️ 和 Nuxt 制作。"
+  }
+}

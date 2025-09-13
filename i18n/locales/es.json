@@ -1,0 +1,98 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "about": "Acerca de",
+    "theme": "Tema"
+  },
+  "home": {
+    "title": "¡Bienvenido a Nuxt 4!",
+    "subtitle": "Esta es tu página de inicio. ¡Comienza a construir algo increíble!",
+    "features": {
+      "title": "Características",
+      "nuxt4": "Nuxt 4.0 con las últimas mejoras",
+      "typescript": "Soporte para TypeScript",
+      "autoimports": "Auto-importaciones",
+      "routing": "Enrutamiento basado en archivos",
+      "pinia": "Pinia para gestión de estado",
+      "eslint": "ESLint para calidad de código",
+      "environment": "Configuración de entornos (DEV/UAT/PROD)",
+      "theme": "Soporte para tema claro/oscuro",
+      "elementplus": "Framework UI Element Plus",
+      "i18n": "Soporte de internacionalización",
+      "axios": "Cliente HTTP Axios"
+    },
+    "environment": {
+      "title": "⚙️ Configuración del Entorno",
+      "environment": "Entorno:",
+      "apiBase": "Base API:",
+      "appName": "Nombre de App:",
+      "logoUrl": "URL del Logo:"
+    },
+    "commands": {
+      "title": "🚀 Comandos de Entorno",
+      "development": "Desarrollo",
+      "uat": "UAT",
+      "production": "Producción",
+      "devDescription": "Usa configuración .env.dev",
+      "uatDescription": "Usa configuración .env.uat",
+      "prodDescription": "Usa configuración .env.prod"
+    },
+    "links": {
+      "title": "Enlaces Rápidos",
+      "aboutTitle": "Página Acerca de",
+      "aboutDescription": "Aprende más sobre este proyecto",
+      "docsTitle": "Documentación",
+      "docsDescription": "Encuentra información detallada sobre las características de Nuxt",
+      "githubTitle": "GitHub",
+      "githubDescription": "Ve el código fuente de Nuxt y contribuye"
+    }
+  },
+  "about": {
+    "title": "Acerca de Este Proyecto",
+    "subtitle": "Esta es una plantilla de aplicación Nuxt 4 con características modernas de desarrollo.",
+    "techStack": {
+      "title": "Tecnologías Utilizadas",
+      "nuxt": {
+        "title": "Nuxt 4",
+        "description": "La última versión del framework Nuxt con rendimiento mejorado y experiencia de desarrollador."
+      },
+      "typescript": {
+        "title": "TypeScript",
+        "description": "Desarrollo con tipos seguros y soporte completo de TypeScript."
+      },
+      "pinia": {
+        "title": "Pinia",
+        "description": "Gestión de estado moderna que es intuitiva y con tipos seguros."
+      },
+      "eslint": {
+        "title": "ESLint",
+        "description": "Herramientas de calidad de código para mantener código consistente y limpio."
+      },
+      "elementplus": {
+        "title": "Element Plus",
+        "description": "Framework UI integral para Vue 3 con temas personalizables."
+      },
+      "i18n": {
+        "title": "Internacionalización",
+        "description": "Soporte multi-idioma con detección automática de locale."
+      },
+      "axios": {
+        "title": "Axios",
+        "description": "Cliente HTTP basado en promesas para comunicación con APIs."
+      }
+    },
+    "backToHome": "← Volver al Inicio"
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "switchTo": "Cambiar a modo {mode}"
+  },
+  "language": {
+    "current": "Idioma",
+    "switch": "Cambiar Idioma"
+  },
+  "footer": {
+    "copyright": "© 2025 Nuxt 4 App. Hecho con ❤️ y Nuxt."
+  }
+}

@@ -1,0 +1,94 @@
+version: '3.8'
+
+services:
+  # Nuxt 4 Application
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: nuxt4-app
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - DATABASE_URL=mysql://nuxt_user:nuxt_password@mysql:3306/nuxt_app
+      - API_BASE=http://localhost:3000/api
+      - APP_NAME=Nuxt 4 Admin Template (Docker)
+      - JWT_SECRET=docker_jwt_secret_change_in_production
+      - LOGO_URL=https://nuxt.com/assets/design-kit/logo/icon-green.svg
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - nuxt-network
+    restart: unless-stopped
+    volumes:
+      - ./logs:/app/logs:rw
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000"]
+      timeout: 5s
+      interval: 30s
+      retries: 3
+      start_period: 40s
+
+  # MySQL Database
+  mysql:
+    image: mysql:8.0
+    container_name: nuxt4-mysql
+    environment:
+      MYSQL_ROOT_PASSWORD: root_password_change_in_production
+      MYSQL_DATABASE: nuxt_app
+      MYSQL_USER: nuxt_user
+      MYSQL_PASSWORD: nuxt_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./docker/mysql/init:/docker-entrypoint-initdb.d:ro
+      - ./docker/mysql/conf:/etc/mysql/conf.d:ro
+    networks:
+      - nuxt-network
+    restart: unless-stopped
+    command: --default-authentication-plugin=mysql_native_password
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-u", "nuxt_user", "-pnuxt_password"]
+      timeout: 5s
+      interval: 10s
+      retries: 5
+      start_period: 30s
+
+  # phpMyAdmin (Optional - for database management)
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin:latest
+    container_name: nuxt4-phpmyadmin
+    environment:
+      PMA_HOST: mysql
+      PMA_PORT: 3306
+      PMA_USER: nuxt_user
+      PMA_PASSWORD: nuxt_password
+      MYSQL_ROOT_PASSWORD: root_password_change_in_production
+    ports:
+      - "8080:80"
+    depends_on:
+      mysql:
+        condition: service_healthy
+    networks:
+      - nuxt-network
+    restart: unless-stopped
+
+# Persistent volumes
+volumes:
+  mysql_data:
+    driver: local
+    driver_opts:
+      type: none
+      o: bind
+      device: ./docker/volumes/mysql
+
+# Networks
+networks:
+  nuxt-network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: 172.20.0.0/16

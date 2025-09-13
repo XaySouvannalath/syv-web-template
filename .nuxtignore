@@ -1,0 +1,33 @@
+# Nuxt build directory
+.nuxt
+
+# Nuxt generate directory
+dist
+
+# Node dependencies
+node_modules
+
+# IDE files
+.vscode
+.idea
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Coverage directory used by tools like istanbul
+coverage
+
+# Environment variables
+.env
+.env.local
+.env.*.local

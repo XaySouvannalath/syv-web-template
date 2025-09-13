@@ -1,0 +1,42 @@
+{
+  "name": "nuxt-admin-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "nuxt dev --dotenv .env.dev",
+    "dev:uat": "nuxt dev --dotenv .env.uat",
+    "dev:prod": "nuxt dev --dotenv .env.prod",
+    "build": "nuxt build --dotenv .env.dev",
+    "build:uat": "nuxt build --dotenv .env.uat",
+    "build:prod": "nuxt build --dotenv .env.prod",
+    "build:docker": "nuxt build --dotenv .env.docker",
+    "start": "nuxt start",
+    "lint": "eslint . --ext .ts,.js,.vue",
+    "preview": "nuxt preview",
+    "docker:build": "docker build -t nuxt4-app .",
+    "docker:run": "docker run -p 3000:3000 nuxt4-app",
+    "docker:up": "docker-compose up -d",
+    "docker:down": "docker-compose down",
+    "docker:logs": "docker-compose logs -f",
+    "docker:rebuild": "docker-compose down && docker-compose build --no-cache && docker-compose up -d"
+  },
+  "dependencies": {
+    "@element-plus/nuxt": "^1.1.4",
+    "@nuxtjs/i18n": "^10.1.0",
+    "@pinia/nuxt": "^0.5.1",
+    "axios": "^1.7.4",
+    "element-plus": "^2.11.2",
+    "nuxt": "^4.0.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.7.0",
+    "@typescript-eslint/parser": "^6.7.0",
+    "eslint": "^8.50.0",
+    "eslint-plugin-vue": "^9.17.0",
+    "sass-embedded": "^1.69.5",
+    "typescript": "^5.3.3",
+    "vue-tsc": "^2.0.0"
+  }
+}
